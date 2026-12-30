@@ -1,0 +1,48 @@
+{
+  "niche": "pest control",
+  "tone": "trusted, urgent, clean",
+  "tagline": "Protect your home, reclaim your space",
+  "primary_hex": "#1F2937",
+  "secondary_hex": "#F59E0B",
+  "accent_hex": "#EF4444",
+  "surface_hex": "#F8FAFC",
+  "ink_hex": "#0F172A",
+  "heading_font": "Outfit",
+  "body_font": "Plus Jakarta Sans",
+  "border_radius": "rounded-2xl",
+  "shadow_style": "shadow-lg shadow-slate-900/5",
+  "brand_initials": "NP",
+  "services": [
+    {
+      "name": "Residential Pest Control",
+      "short": "Targeted treatment for ants, cockroaches, and termites",
+      "benefit": "Long-term protection for your family and property"
+    },
+    {
+      "name": "Termite Inspection",
+      "short": "Thorough inspection to detect early infestations",
+      "benefit": "Prevent structural damage before it spreads"
+    },
+    {
+      "name": "Rodent Control",
+      "short": "Safe removal and exclusion of mice and rats",
+      "benefit": "Secure your home from chewed wires and contamination"
+    },
+    {
+      "name": "Bed Bug Treatment",
+      "short": "Heat and chemical treatments to eliminate infestations",
+      "benefit": "Restore peaceful sleep without chemical overload"
+    },
+    {
+      "name": "Mosquito Fogging",
+      "short": "Environmental treatment to reduce mosquito populations",
+      "benefit": "Enjoy outdoor spaces without bites and health risks"
+    },
+    {
+      "name": "Wasp Nest Removal",
+      "short": "Safe and swift removal of active nests",
+      "benefit": "Protect children and pets from painful stings"
+    }
+  ],
+  "business_hours": "Mon - Sat: By Appointment / Call for Hours"
+}

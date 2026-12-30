@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Booking | Nima Pest Control</title>
+  <meta name="description" content="Contact Nima Pest Control for residential and commercial pest control services. Book an inspection or treatment today.">
+  
+  <!-- Open Graph / Social -->
+  <meta property="og:title" content="Nima Pest Control | Contact & Booking">
+  <meta property="og:description" content="Contact Nima Pest Control for residential and commercial pest control services. Book an inspection or treatment today.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nima-pest-control.com/contact.html">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1601872862802-5b2c7c5c7e0d?w=1200&h=630&fit=crop">
+
+  <!-- Tailwind CDN with design tokens -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1F2937',
+            secondary: '#F59E0B',
+            accent: '#EF4444',
+            surface: '#F8FAFC',
+            ink: '#0F172A',
+          },
+          fontFamily: {
+            heading: ['Outfit', 'sans-serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Nima Pest Control",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "A/501, Shantam, beside Bhavya Residency, Parvati Nagar, Tarsali, Vadodara, Gujarat 390009"
+    },
+    "telephone": "073834 59245",
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "37"
+    }
+  }
+  </script>
+
+  <style>
+    /* Focus states for accessibility */
+    a:focus-visible, button:focus-visible { outline: 2px solid #F59E0B; outline-offset: 2px; }
+    
+    /* Reduced motion */
+    @media (prefers-reduced-motion: reduce) {
+      * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body class="overflow-x-hidden bg-surface text-ink font-sans">
+
+  <!-- ============================ STICKY HEADER ============================ -->
+  <header class="fixed top-0 left-0 right-0 z-50 border-b border-slate-200/50 bg-opacity-80 bg-surface/90 backdrop-blur-sm">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <!-- Brand Mark -->
+      <div class="flex items-center gap-2">
+        <!-- Inline SVG Brand Icon -->
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="#1F2937" stroke-width="1.5" class="shrink-0">
+          <rect x="6" y="6" width="20" height="20" rx="4" ry="4"/>
+          <path d="M14 2L20 8L26 2" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M2 10L8 16L14 10" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M2 22L8 28L14 22" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M20 30L26 24L30 30" stroke="currentColor" stroke-width="1.5"/>
+        </svg>
+        <span class="text-xl font-bold tracking-tight">Nima Pest Control</span>
+      </div>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="relative text-slate-400 hover:text-primary transition-colors text-sm font-medium">Home</a>
+        <a href="about.html" class="relative text-slate-400 hover:text-primary transition-colors text-sm font-medium">About</a>
+        <a href="services.html" class="relative text-slate-400 hover:text-primary transition-colors text-sm font-medium">Services</a>
+        <a href="reviews.html" class="relative text-slate-400 hover:text-primary transition-colors text-sm font-medium">Reviews</a>
+        <a href="contact.html" class="relative inline-flex items-center gap-1.5 text-primary font-medium border-b-2 border-primary after:content-[''] after:absolute after:left-0 after:bottom-after:-1.5 after:w-full after:h-0.5 after:transition-all duration-200">Contact</a>
+      </nav>
+
+      <!-- Right CTA Buttons -->
+      <div class="flex items-center gap-3">
+        <a href="tel:073834 59245" class="relative inline-flex items-center gap-1.5 text-sm font-medium text-primary hover:underline">
+          Call Now
+        </a>
+        <a href="contact.html" class="inline-flex items-center gap-1.5 rounded-2xl bg-primary px-4 py-2 text-sm font-medium text-white hover:opacity-90 transition-opacity">
+          Book Visit
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============================ MOBILE DRAWER ============================ -->
+  <div class="mobile-drawer fixed inset-0 z-40 bg-slate-900/95 hidden" id="mobileDrawer">
+    <div class="flex flex-col h-full p-6 pt-16">
+      <a href="index.html" class="text-2xl font-bold text-primary mb-8">Nima Pest Control</a>
+      <nav class="flex flex-col gap-4">
+        <a href="index.html" class="text-lg hover:text-primary transition-colors">Home</a>
+        <a href="about.html" class="text-lg hover:text-primary transition-colors">About</a>
+        <a href="services.html" class="text-lg hover:text-primary transition-colors">Services</a>
+        <a href="reviews.html" class="text-lg hover:text-primary transition-colors">Reviews</a>
+        <a href="contact.html" class="text-lg hover:text-primary transition-colors contact-active">Contact</a>
+      </nav>
+      <div class="mt-8 pt-8 border-t border-slate-800/30">
+        <p class="text-sm text-slate-400">A/501, Shantam, beside Bhavya Residency, Parvati Nagar, Tarsali, Vadodara, Gujarat 390009</p>
+        <a href="tel:073834 59245" class="text-primary font-medium mt-2 block">Call: 073834 59245</a>
+        <a href="https://wa.me/917383459245" class="text-secondary mt-1 block">WhatsApp: 917383459245</a>
+      </div>
+    </div>
+    <div class="mobile-overlay fixed inset-0 z-30 bg-black/40 hidden" id="mobileOverlay"></div>
+  </div>
+
+  <!-- ============================ HERO SECTION ============================ -->
+  <main class="pt-20 pb-12">
+    <div class="max-w-7xl mx-auto px-6">
+      <section class="mb-12">
+        <h1 class="text-4xl md:text-5xl font-bold tracking-tight text-primary mb-4">Get in Touch</h1>
+        <p class="text-lg text-slate-600 max-w-2xl">Protect your home, reclaim your space. Let's discuss your pest control needs.</p>
+      </section>
+
+      <!-- Quick Action Cards -->
+      <section class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-12">
+        <div class="group rounded-2xl bg-white p-5 shadow-lg shadow-slate-900/5 hover:shadow-2xl transition-shadow">
+          <div class="flex items-center gap-3 mb-3">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="1.5" class="shrink-0">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 1.72 3.31 19.79 19.79 0 0 1-8.66 6.01 2 2 0 0 1-3.07 1.44h3a2 2 0 0 1 1.72 3.31 19.79 19.79 0 0 1-8.66 6.01 2 2 0 0 1-3.07 1.44h3a2 2 0 0 1 1.72 3.31 19.79 19.79 0 0 1-8.67 6.02 2 2 0 0 1-6-6 19.5 19.5 0 0 1-3.07-8.67 19.79 19.79 0 0 1-8.63-3.07A2 2 0 0 1 2 8v-3"/>
+              <line x1="1" y1="1" x2="23" y2="23"/>
+            </svg>
+            <div>
+              <p class="font-medium text-primary">Click to Call</p>
+              <p class="text-sm text-slate-500">073834 59245</p>
+            </div>
+          </div>
+          <a href="tel:073834 59245" class="text-xs text-secondary hover:text-primary transition-colors">Call Now →</a>
+        </div>
+
+        <div class="group rounded-2xl bg-white p-5 shadow-lg shadow-slate-900/5 hover:shadow-2xl transition-shadow">
+          <div class="flex items-center gap-3 mb-3">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#25D366" stroke-width="1.5" class="shrink-0">
+              <path d="M22 2l-10 10-5-5-7 7-3 9 2 2h8l-3.5 5.5A2 2 0 0 1 4.19 17H7l-2.3-13A2 2 0 0 1 16.71 2H22z"/>
+            </svg>
+            <div>
+              <p class="font-medium text-secondary">WhatsApp Message</p>
+              <p class="text-sm text-slate-500">917383459245</p>
+            </div>
+          </div>
+          <a href="https://wa.me/917383459245" class="text-xs text-secondary hover:text-primary transition-colors">Message →</a>
+        </div>
+      </section>
+
+      <!-- Business Hours & Address -->
+      <section class="rounded-2xl bg-white p-6 shadow-lg shadow-slate-900/5">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div>
+            <h3 class="font-medium text-primary mb-3">Business Hours</h3>
+            <p class="text-sm text-slate-500">Mon - Sat: By Appointment / Call for Hours</p>
+          </div>
+          <div>
+            <h3 class="font-medium text-primary mb-3">Location</h3>
+            <p class="text-sm text-slate-500">A/501, Shantam, beside Bhavya Residency, Parvati Nagar, Tarsali, Vadodara, Gujarat 390009</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Google Maps Embed -->
+      <section class="mt-8 rounded-2xl bg-white overflow-hidden shadow-lg shadow-slate-900/5">
+        <div class="relative">
+          <iframe
+            class="w-full h-[420] object-cover"
+            src="https://maps.google.com/maps?q=Nima%20Pest%20Control%20A/501%2C%20Shantam%2C%20beside%20Bhavya%20Residency%2C%20Parvati%20Nagar%2C%20Tarsali%2C%20Vadodara%2C%20Gujarat%20390009&output=embed"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+          <div class="absolute inset-0 bg-gradient-to-t from-white via-white/90 to-transparent opacity-95"></div>
+        </div>
+        <div class="p-4 text-center">
+          <a href="https://www.google.com/maps/dir/?api=1&destination=A/501%2C%20Shantam%2C%20beside%20Bhavya%20Residency%2C%20Parvati%20Nagar%2C%20Tarsali%2C%20Vadodara%2C%20Gujarat%20390009" target="_blank" class="text-primary hover:underline text-sm font-medium">Open in Google Maps →</a>
+        </div>
+      </section>
+
+      <!-- Booking / Inquiry Form -->
+      <section class="mt-10 rounded-2xl bg-white p-6 shadow-lg shadow-slate-900/5">
+        <h2 class="text-xl font-bold text-primary mb-6">Book a Service</h2>
+        
+        <form id="bookingForm" novalidate>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-sm font-medium mb-2">Full Name</label>
+              <input type="text" name="fullName" required class="w-full rounded-xl border border-slate-300 rounded-2xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-primary transition-colors">
+            </div>
+            <div>
+              <label class="block text-sm font-medium mb-2">Phone Number</label>
+              <input type="tel" name="phone" required class="w-full rounded-xl border border-slate-300 rounded-2xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-primary transition-colors">
+            </div>
+          </div>
+
+          <div class="mt-4">
+            <label class="block text-sm font-medium mb-2">Service Required</label>
+            <select name="service" required class="w-full rounded-xl border border-slate-300 rounded-2xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-primary transition-colors appearance-none bg-white">
+              <option value="" disabled selected>Select a service</option>
+              <option value="Residential Pest Control">Residential Pest Control</option>
+              <option value="Termite Inspection">Termite Inspection</option>
+              <option value="Rodent Control">Rodent Control</option>
+              <option value="Bed Bug Treatment">Bed Bug Treatment</option>
+              <option value="Mosquito Fogging">Mosquito Fogging</option>
+              <option value="Wasp Nest Removal">Wasp Nest Removal</option>
+            </select>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4">
+            <div>
+              <label class="block text-sm font-medium mb-2">Preferred Date</label>
+              <input type="date" name="date" required class="w-full rounded-xl border border-slate-300 rounded-2xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-primary transition-colors">
+            </div>
+            <div>
+              <label class="block text-sm font-medium mb-2">Preferred Time</label>
+              <input type="time" name="time" required class="w-full rounded-xl border border-slate-300 rounded-2xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-primary transition-colors">
+            </div>
+          </div>
+
+          <div class="mt-4">
+            <label class="block text-sm font-medium mb-2">Message</label>
+            <textarea name="message" rows="3" class="w-full rounded-xl border border-slate-300 rounded-2xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-primary resize-none transition-colors"></textarea>
+          </div>
+
+          <button type="submit" class="mt-6 w-full rounded-2xl bg-primary px-6 py-3 text-lg font-medium text-white hover:opacity-90 transition-opacity">
+            Submit Booking
+          </button>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <!-- ============================ FOOTER ============================ -->
+  <footer class="border-t border-slate-200/50 bg-slate-900/80">
+    <div class="max-w-7xl mx-auto px-6 py-8">
+      <div class="grid grid-cols-1 md:grid-cols-5 gap-8">
+        <!-- Brand -->
+        <div class="col-span-1">
+          <div class="flex items-center gap-2 mb-4">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none" stroke="#F59E0B" stroke-width="1.5" class="shrink-0">
+              <rect x="6" y="6" width="20" height="20" rx="4" ry="4"/>
+              <path d="M14 2L20 8L26 2" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M2 10L8 16L14 10" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M2 22L8 28L14 22" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M20 30L26 24L30 30" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+            <span class="text-xl font-bold text-white">Nima Pest Control</span>
+          </div>
+          <p class="text-sm text-slate-400">Protecting homes and businesses from pests since 2020.</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="font-medium text-slate-100 mb-4">Quick Links</h4>
+          <nav class="space-y-2">
+            <a href="index.html" class="text-slate-400 hover:text-primary transition-colors text-sm">Home</a>
+            <a href="about.html" class="text-slate-400 hover:text-primary transition-colors text-sm">About</a>
+            <a href="services.html" class="text-slate-400 hover:text-primary transition-colors text-sm">Services</a>
+            <a href="reviews.html" class="text-slate-400 hover:text-primary transition-colors text-sm">Reviews</a>
+            <a href="contact.html" class="text-slate-400 hover:text-primary transition-colors text-sm">Contact</a>
+          </nav>
+        </div>
+
+        <!-- Services Summary -->
+        <div>
+          <h4 class="font-medium text-slate-100 mb-4">Services</h4>
+          <ul class="space-y-2 text-slate-400 text-sm">
+            <li>Residential Pest Control</li>
+            <li>Termite Inspection</li>
+            <li>Rodent Control</li>
+            <li>Bed Bug Treatment</li>
+            <li>Mosquito Fogging</li>
+            <li>Wasp Nest Removal</li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div>
+          <h4 class="font-medium text-slate-100 mb-4">Contact</h4>
+          <p class="text-slate-400 text-sm mb-2">📍 A/501, Shantam, beside Bhavya Residency, Parvati Nagar, Tarsali, Vadodara, Gujarat 390009</p>
+          <p class="text-slate-400 text-sm mb-2">☎️ 073834 59245</p>
+          <p class="text-slate-400 text-sm">💬 917383459245 (WhatsApp)</p>
+        </div>
+
+        <!-- Hours -->
+        <div>
+          <h4 class="font-medium text-slate-100 mb-4">Hours</h4>
+          <p class="text-slate-400 text-sm">Mon - Sat: By Appointment</p>
+        </div>
+      </div>
+
+      <div class="mt-8 pt-8 border-t border-slate-800/30 text-center">
+        <p class="text-slate-500 text-sm">© 2024 Nima Pest Control. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================ BOTTOM WHATSAPP BUTTON ============================ -->
+  <a href="https://wa.me/917383459245" class="fixed bottom-6 right-6 z-50 rounded-full bg-primary p-3 hover:opacity-90 transition-opacity shadow-lg shadow-slate-900/5" aria-label="WhatsApp Nima Pest Control">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.5" class="shrink-0">
+      <path d="M17 2a1 1 0 0 0-1 1v1a1 1 0 0 0 1 1v1a1 1 0 0 0 1-1v1a1 1 0 0 0-1-1v-1a1 1 0 0 0-1-1v-1a1 1 0 0 0 1-1v-1z"/>
+      <path d="M2 8a1 1 0 0 1 1-1h5.586a1 1 0 0 1 .707.293l2.828 2.828a1 1 0 0 1 0 1.414l-2.828 2.828a1 1 0 0 1-.707.293H9.5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2H5a2 2 0 0 1 2-2H2v6z"/>
+    </svg>
+  </a>
+
+  <!-- ============================ FOOTER SCRIPT ============================ -->
+  <script>
+    // Mobile Hamburger Toggle
+    const hamburger = document.querySelector('header .toggle-btn');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    const mobileOverlay = document.getElementById('mobileOverlay');
+    const contactLink = document.querySelector('.contact-active');
+
+    function openDrawer() {
+      mobileDrawer.class.remove('hidden');
+      mobileDrawer.class.add('flex');
+      mobileOverlay.class.remove('hidden');
+      mobileOverlay.class.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeDrawer() {
+      mobileDrawer.class.add('hidden');
+      mobileDrawer.class.remove('flex');
+      mobileOverlay.class.add('hidden');
+      mobileOverlay.class.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    // Toggle button (we'll add it via CSS selector target)
+    document.querySelector('header').addEventListener('click', (e) => {
+      if (e.target.classList.contains('toggle-btn') || e.target.parent.classList.contains('toggle-btn')) {
+        if (mobileDrawer.classList.contains('hidden')) openDrawer();
+        else closeDrawer();
+      }
+    });
+
+    // Mobile overlay click to close
+    mobileOverlay.addEventListener('click', closeDrawer);
+
+    // Close drawer on nav link click
+    mobileDrawer.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', closeDrawer);
+    });
+
+    // IntersectionObserver for scroll reveal
+    document.addEventListener('DOMContentLoaded', () => {
+      const observerOptions = {
+        root: null,
+        rootMargin: '0px',
+        threshold: 0.1,
+        // Respect reduced motion preference
+        delay: 0
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.style.opacity = '1';
+            entry.target.style.transform = 'translateY(0)';
+          }
+        });
+      }, observerOptions);
+
+      // Reveal all sections - but keep visible by default if already in viewport
+      document.querySelectorAll('section').forEach(section => {
+        section.style.opacity = '1';
+        section.style.transform = 'translateY(0)';
+        section.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+        observer.observe(section);
+      });
+    });
+  </script>
+</body>
+</html>

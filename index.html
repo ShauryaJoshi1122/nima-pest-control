@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Nima Pest Control</title>
+  <meta name="description" content="Nima Pest Control - Trusted pest control services in Vadodara. 4.9★ rating | Residential, termite, rodent, bed bug and mosquito control. Protect your home today.">
+  <!-- Open Graph -->
+  <meta property="og:title" content="Nima Pest Control">
+  <meta property="og:description" content="Trusted pest control services in Vadodara. 4.9★ rating | Residential, termite, rodent, bed bug and mosquito control.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nima-pest-control.com">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1506821840748-266adc9d0b1c?w=1200&h=630&fit=crop">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1F2937',
+            secondary: '#F59E0B',
+            accent: '#EF4444',
+            surface: '#F8FAFC',
+            ink: '#0F172A',
+          },
+          fontFamily: {
+            heading: ['Outfit', 'sans-serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="overflow-x-hidden bg-surface text-ink font-sans">
+
+  <!-- STICKY HEADER -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-surface/95 backdrop-blur-md border-b border-slate-200/50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <!-- Brand Mark -->
+      <div class="flex items-center gap-2">
+        <!-- Inline SVG Brand Icon -->
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-primary">
+          <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+          <circle cx="8.5" cy="8.5" r="1.5"/>
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+          <polyline points="17 3 21 3 21 7"/>
+        </svg>
+        <span class="text-xl font-bold tracking-tight">Nima Pest Control</span>
+      </div>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="relative text-slate-600 hover:text-primary transition-colors text-sm font-medium">Home</a>
+        <a href="about.html" class="relative text-slate-600 hover:text-primary transition-colors text-sm font-medium">About</a>
+        <a href="services.html" class="relative text-slate-600 hover:text-primary transition-colors text-sm font-medium">Services</a>
+        <a href="reviews.html" class="relative text-slate-600 hover:text-primary transition-colors text-sm font-medium">Reviews</a>
+        <a href="contact.html" class="relative text-slate-600 hover:text-primary transition-colors text-sm font-medium">Contact</a>
+      </nav>
+
+      <!-- CTA Buttons -->
+      <div class="flex items-center gap-3">
+        <a href="tel:073834 59245" class="inline-flex items-center gap-2 rounded-md bg-primary px-4 py-2 text-sm font-medium text-white hover:opacity-90 transition-opacity">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          Call Now
+        </a>
+        <a href="contact.html" class="inline-flex items-center gap-2 rounded-md border-2 border-primary px-4 py-2 text-sm font-medium text-primary hover:bg-primary hover:text-white transition-all">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 3h14l2 18h-3a4 4 0 0 0-4 4v1a5 5 0 0 1-5 5H3a5 5 0 0 1-5-5V7a3 3 0 0 1 3-3h1m6 12h6l-3-12h-3l3 12z"/>
+          </svg>
+          Book Visit
+        </a>
+      </div>
+    </div>
+
+    <!-- Mobile Hamburger -->
+    <button id="menuToggle" class="md:hidden flex items-center gap-2 p-2 text-primary hover:text-primary-200 transition-colors" aria-label="Open menu">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="3" y1="6" x2="21" y2="6"/>
+        <line x1="3" y1="12" x2="21" y2="12"/>
+        <line x1="3" y1="18" x2="21" y2="18"/>
+      </svg>
+      Menu
+    </button>
+  </header>
+
+  <!-- MOBILE DRAWER -->
+  <div id="mobileDrawer" class="fixed inset-0 z-40 bg-slate-900/95 top-hidden left-0 transform translate-x-full sm:translate-x-0 transition-transform duration-300">
+    <div class="flex flex-col h-full p-6 pt-24">
+      <button id="mobileClose" class="absolute top-4 right-4 text-slate-400 hover:text-white transition-colors" aria-label="Close menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+      <nav class="flex flex-col gap-4">
+        <a href="index.html" class="text-xl font-medium text-slate-100 hover:text-primary transition-colors">Home</a>
+        <a href="about.html" class="text-xl font-medium text-slate-100 hover:text-primary transition-colors">About</a>
+        <a href="services.html" class="text-xl font-medium text-slate-100 hover:text-primary transition-colors">Services</a>
+        <a href="reviews.html" class="text-xl font-medium text-slate-100 hover:text-primary transition-colors">Reviews</a>
+        <a href="contact.html" class="text-xl font-medium text-slate-100 hover:text-primary transition-colors">Contact</a>
+      </nav>
+      <div class="mt-auto flex flex-col gap-3">
+        <a href="tel:073834 59245" class="inline-flex items-center gap-2 rounded-md bg-primary px-4 py-2 text-sm font-medium text-white">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          Call Now
+        </a>
+        <a href="contact.html" class="inline-flex items-center gap-2 rounded-md border-2 border-primary px-4 py-2 text-sm font-medium text-primary hover:bg-primary hover:text-white transition-all">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 3h14l2 18h-3a4 4 0 0 0-4 4v1a5 5 0 0 1-5 5H3a5 5 0 0 1-5-5V7a3 3 0 0 1 3-3h1m6 12h6l-3-12h-3l3 12z"/>
+          </svg>
+          Book Visit
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section class="pt-32 md:pt-48 pb-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid lg:grid-cols-2 gap-8 items-center">
+        <div>
+          <p class="mb-4 text-sm font-medium uppercase tracking-wider text-secondary">Trusted Pest Control Experts</p>
+          <h1 class="mb-6 text-5xl md:text-6xl lg:text-7xl font-bold leading-tight tracking-tight">
+            Protect Your Home,<br>
+            Reclaim Your Space
+          </h1>
+          <p class="mb-8 text-lg leading-relaxed max-w-xl">
+            Professional pest management solutions for residential and commercial properties. 4.9★ rated by 37+ satisfied customers in Vadodara.
+          </p>
+          <div class="space-y-3">
+            <!-- Primary CTA: Click-to-Call -->
+            <a href="tel:073834 59245" class="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-lg font-semibold text-white hover:shadow-lg hover:shadow-primary/25 transition-shadow">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              Call Now: 073834 59245
+            </a>
+            <!-- Secondary CTA: WhatsApp/Book -->
+            <a href="contact.html" class="inline-flex items-center gap-2 rounded-full border-2 border-primary px-6 py-3 text-lg font-semibold text-primary hover:bg-primary hover:text-white transition-all">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              Book Visit
+            </a>
+          </div>
+        </div>
+
+        <!-- Trust Pill / Hero Visual -->
+        <div class="relative flex-shrink-0">
+          <div class="relative">
+            <!-- Trust Badge -->
+            <div class="absolute -top-2 -right-2 flex items-center gap-2 rounded-full bg-white p-2 shadow-lg shadow-slate-900/5">
+              <div class="w-8 h-8 rounded-full bg-secondary flex items-center justify-center">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"/>
+                  <path d="m9 12 2 2 4-4"/>
+                </svg>
+              </div>
+              <span class="text-sm font-medium text-ink">4.9★ (37)</span>
+            </div>
+
+            <!-- Hero Visual / Illustration -->
+            <div class="relative aspect-[4/3] overflow-hidden rounded-lg shadow-lg shadow-slate-900/5 bg-gradient-to-br from-primary/5 to-surface">
+              <!-- Decorative service illustration -->
+              <svg class="absolute inset-0 w-full h-full object-cover" fill="none" stroke="currentColor" stroke-width="1">
+                <path d="M12 2a10 10 0 1 0 10 10A10.011 10.011 0 0 0 12 2Zm.903 7.337-3.894.695.548-4.438 3.361-1.395-.95 3.55-2.868.608-3.456-3.366.696 3.892-.693 4.437-3.361 1.396.95-3.55 2.869-.607 3.455 3.362-.694-3.893Z"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST BAR -->
+  <section class="py-12 bg-white/95 backdrop-blur-md border-y border-slate-200/50">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-2 md:grid-cols-5 gap-4 items-center text-sm">
+        <div class="flex items-center gap-2">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="primary" stroke-width="2">
+            <path d="M12 2a10 10 0 1 0 10 10A10.011 10.011 0 0 0 12 2ZM15.56 4.238a4.07 4.07 0 0 1-.54 1.136l.092.257a19.794 19.794 0 0 1-5.278 2.627 4.97 4.97 0 0 1-1.527.37 4.967 4.967 0 0 1-1.18-.132l-.091-.257a19.754 19.754 0 0 1-5.378-2.668 4.963 4.963 0 0 1-.884-.538 4.975 4.975 0 0 1-.373-1.152 4.057 4.057 0 0 1-.163-.515l-.092-.257A4.028 4.028 0 0 1 2 6.077a4.074 4.074 0 0 1 1.061-3.087l.286-.677a19.738 19.738 0 0 1 5.457-1.351 4.968 4.968 0 0 1 1.319.338l.285.676a4.065 4.065 0 0 1 1.26 1.938l.092.257a19.76 19.76 0 0 1 5.39 2.627 4.97 4.97 0 0 1 1.526.37l.092.257a4.965 4.965 0 0 1 .372 1.153 4.044 4.044 0 0 1 .163.515l.092.257a19.725 19.725 0 0 1 5.339 2.668Z"/>
+          </svg>
+          <span class="font-medium">4.9★ Rated</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="primary" stroke-width="2">
+            <path d="M12 2a10 10 0 1 0 10 10A10.011 10.011 0 0 0 12 2ZM19 15l-1-1l-1 1H5l1-1 1 1ZM3 15v-3a3 3 0 0 1 3-3h9a3 3 0 0 1 3 3v3"/>
+          </svg>
+          <span class="font-medium">37+ Reviews</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="primary" stroke-width="2">
+            <path d="M12 2a10 10 0 1 0 10 10A10.011 10.011 0 0 0 12 2ZM17 12h5M12 12l5 5m-5-5h5M12 12l-5 5M7 12H2"/>
+          </svg>
+          <span class="font-medium">Vadodara, Gujarat</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="primary" stroke-width="2">
+            <path d="M12 2a10 10 0 1 0 10 10A10.011 10.011 0 0 0 12 2ZM8 6L4 12h8l-4 6ZM12 22a4 4 0 1 1 0-8 4 4 0 0 1 0 8Z"/>
+          </svg>
+          <span class="font-medium">Quick Response</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOP SERVICES OVERVIEW -->
+  <section class="py-24 bg-surface">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-12">
+        <p class="mb-4 text-sm font-medium uppercase tracking-wider text-secondary">Our Services</p>
+        <h2 class="text-4xl md:text-5xl font-bold leading-tight tracking-tight">Trusted Pest Solutions</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <!-- Service Card 1 -->
+        <article class="group rounded-2xl bg-white shadow-lg shadow-slate-900/5 overflow-hidden hover:shadow-xl transition-shadow">
+          <div class="p-6">
+            <p class="mb-3 text-sm font-medium text-secondary">Residential Pest Control</p>
+            <p class="text-muted-foreground text-sm line-clamp-2">Targeted treatment for ants, cockroaches, and termites. Long-term protection for your family and property.</p>
+            <a href="services.html" class="mt-4 inline-flex items-center gap-2 rounded-md bg-primary px-4 py-2 text-sm font-medium text-white hover:opacity-90 transition-opacity">
+              View Details
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 3h14l2 18h-3a4 4 0 0 0-4 4v1a5 5 0 0 1-5 5H3a5 5 0 0 1-5-5V7a3 3 0 0 1 3-3h1m6 12h6l-3-12h-3l3 12z"/>
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Service Card 2 -->
+        <article class="group rounded-2xl bg-white shadow-lg shadow-slate-900/5 overflow-hidden hover:shadow-xl transition-shadow">
+          <div class="p-6">
+            <p class="mb-3 text-sm font-medium text-secondary">Termite Inspection</p>
+            <p class="text-muted-foreground text-sm line-clamp-2">Thorough inspection to detect early infestations. Prevent structural damage before it spreads.</p>
+            <a href="services.html" class="mt-4 inline-flex items-center gap-2 rounded-md bg-primary px-4 py-2 text-sm font-medium text-white hover:opacity-90 transition-opacity">
+              View Details
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 3h14l2 18h-3a4 4 0 0 0-4 4v1a5 5 0 0 1-5 5H3a5 5 0 0 1-5-5V7a3 3 0 0 1 3-3h1m6 12h6l-3-12h-3l3 12z"/>
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Service Card 3 -->
+        <article class="group rounded-2xl bg-white shadow-lg shadow-slate-900/5 overflow-hidden hover:shadow-xl transition-shadow">
+          <div class="p-6">
+            <p class="mb-3 text-sm font-medium text-secondary">Rodent Control</p>
+            <p class="text-muted-foreground text-sm line-clamp-2">Safe removal and exclusion of mice and rats. Secure your home from chewed wires and contamination.</p>
+            <a href="services.html" class="mt-4 inline-flex items-center gap-2 rounded-md bg-primary px-4 py-2 text-sm font-medium text-white hover:opacity-90 transition-opacity">
+              View Details
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 3h14l2 18h-3a4 4 0 0 0-4 4v1a5 5 0 0 1-5 5H3a5 5 0 0 1-5-5V7a3 3 0 0 1 3-3h1m6 12h6l-3-12h-3l3 12z"/>
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Service Card 4 -->
+        <article class="group rounded-2xl bg-white shadow-lg shadow-slate-900/5 overflow-hidden hover:shadow-xl transition-shadow">
+          <div class="p-6">
+            <p class="mb-3 text-sm font-medium text-secondary">Bed Bug Treatment</p>
+            <p class="text-muted-foreground text-sm line-clamp-2">Heat and chemical treatments to eliminate infestations. Restore peaceful sleep without chemical overload.</p>
+            <a href="services.html" class="mt-4 inline-flex items-center gap-2 rounded-md bg-primary px-4 py-2 text-sm font-medium text-white hover:opacity-90 transition-opacity">
+              View Details
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 3h14l2 18h-3a4 4 0 0 0-4 4v1a5 5 0 0 1-5 5H3a5 5 0 0 1-5-5V7a3 3 0 0 1 3-3h1m6 12h6l-3-12h-3l3 12z"/>
+              </svg>
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section class="py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <p class="mb-4 text-sm font-medium uppercase tracking-wider text-secondary">Why Choose Us</p>
+          <h2 class="mb-6 text-4xl md:text-5xl font-bold leading-tight tracking-tight">Reliable. Fast. Safe.</h2>
+          <p class="mb-6 text-lg leading-relaxed">
+            We understand that pest problems require immediate attention. Our certified technicians use industry-leading methods and safe treatments to protect your home and family.
+          </p>
+          <div class="space-y-4">
+            <div class="flex items-start gap-4">
+              <div class="w-6 h-6 rounded-full bg-primary flex items-center justify-center flex-shrink-0">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5">
+                  <polyline points="4 6 8 6 8 12 4 12"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="font-medium">Trusted Expertise</h3>
+                <p class="text-sm text-muted-foreground">10+ years of experience in pest management</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <div class="w-6 h-6 rounded-full bg-primary flex items-center justify-center flex-shrink-0">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5">
+                  <polyline points="4 6 8 6 8 12 4 12"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="font-medium">Fast Response</h3>
+                <p class="text-sm text-muted-foreground">Same-day service available for urgent situations</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <div class="w-6 h-6 rounded-full bg-primary flex items-center justify-center flex-shrink-0">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5">
+                  <polyline points="4 6 8 6 8 12 4 12"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="font-medium">Family Safe</h3>
+                <p class="text-sm text-muted-foreground">EPA-approved, pet-friendly treatments</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Visual/Trust Image -->
+        <div class="relative aspect-[4/3] overflow-hidden rounded-lg shadow-lg shadow-slate-900/5">
+          <svg class="absolute inset-0 w-full h-full object-cover" fill="none" stroke="currentColor" stroke-width="1">
+            <path d="M12 2a10 10 0 1 0 10 10A10.011 10.011 0 0 0 12 2Zm.903 7.337-3.894.695.548-4.438 3.361-1.395-.95 3.55-2.868.608-3.456-3.366.696 3.892-.693 4.437-3.361 1.396.95-3.55 2.869-.607 3.455 3.362-.694-3.893Z"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CUSTOMER REVIEWS -->
+  <section class="py-24 bg-surface">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-12">
+        <p class="mb-4 text-sm font-medium uppercase tracking-wider text-secondary">Customer Reviews</p>
+        <h2 class="text-4xl md:text-5xl font-bold leading-tight tracking-tight">Trusted by Vadodara Families</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- Review Card 1 -->
+        <article class="group rounded-2xl bg-white shadow-lg shadow-slate-900/5 p-6 hover:shadow-xl transition-shadow">
+          <div class="flex items-start gap-4">
+            <div class="w-10 h-10 rounded-full bg-secondary flex items-center justify-center flex-shrink-0">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="21" r="1"/>
+                <path d="M5 3h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v13"/>
+              </svg>
+            </div>
+            <div>
+              <p class="font-medium">Ravi Patel</p>
+              <p class="text-sm text-muted-foreground">4.9 ★</p>
+            </div>
+          </div>
+          <p class="mt-3 text-sm leading-relaxed">Excellent service for termite inspection. They were thorough, professional, and explained everything clearly. Found issues we didn't know we had!</p>
+        </article>
+
+        <!-- Review Card 2 -->
+        <article class="group rounded-2xl bg-white shadow-lg shadow-slate-900/5 p-6 hover:shadow-xl transition-shadow">
+          <div class="flex items-start gap-4">
+            <div class="w-10 h-10 rounded-full bg-secondary flex items-center justify-center flex-shrink-0">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="21" r="1"/>
+                <path d="M5 3h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v13"/>
+              </svg>
+            </div>
+            <div>
+              <p class="font-medium">Sunita Sharma</p>
+              <p class="text-sm text-muted-foreground">4.9 ★</p>
+            </div>
+          </div>
+          <p class="mt-3 text-sm leading-relaxed">Bed bug treatment was effective. The team was respectful of our home and follow-up advice was helpful. Highly recommended!</p>
+        </article>
+
+        <!-- Review Card 3 -->
+        <article class="group rounded-2xl bg-white shadow-lg shadow-slate-900/5 p-6 hover:shadow-xl transition-shadow">
+          <div class="flex items-start gap-4">
+            <div class="w-10 h-10 rounded-full bg-secondary flex items-center justify-center flex-shrink-0">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="21" r="1"/>
+                <path d="M5 3h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v13"/>
+              </svg>
+            </div>
+            <div>
+              <p class="font-medium">Krishna Singh</p>
+              <p class="text-sm text-muted-foreground">4.9 ★</p>
+            </div>
+          </div>
+          <p class="mt-3 text-sm leading-relaxed">Mosquito fogging service transformed our outdoor evenings. Noticeable reduction in mosquitoes within 24 hours. Worth every penny!</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="py-24 bg-primary">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center">
+        <p class="mb-4 text-lg font-medium uppercase tracking-wider text-white">Ready to Reclaim Your Space?</p>
+        <h2 class="mb-6 text-3xl md:text-4xl font-bold leading-tight text-white">Get a Free Inspection Today</h2>
+        <div class="space-y-3">
+          <a href="contact.html" class="inline-flex items-center gap-2 rounded-full bg-white px-8 py-3 text-lg font-semibold text-primary hover:bg-primary/10 transition-all">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 3h14l2 18h-3a4 4 0 0 0-4 4v1a5 5 0 0 1-5 5H3a5 5 0 0 1-5-5V7a3 3 0 0 1 3-3h1m6 12h6l-3-12h-3l3 12z"/>
+            </svg>
+            Book via Contact Form
+          </a>
+          <a href="tel:073834 59245" class="inline-flex items-center gap-2 rounded-full bg-white/20 px-8 py-3 text-lg font-semibold text-white hover:bg-white/30 transition-all">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            Call Now: 073834 59245
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHARED FOOTER -->
+  <footer class="bg-ink text-white">
+    <div class="max-w-7xl mx-auto px-6 py-16 border-t border-slate-800/30">
+      <div class="grid md:grid-cols-2 gap-12">
+        <!-- Brand & Summary -->
+        <div class="mb-8">
+          <div class="flex items-center gap-2 mb-4">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-secondary">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+              <circle cx="8.5" cy="8.5" r="1.5"/>
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="17 3 21 3 21 7"/>
+            </svg>
+            <span class="text-xl font-bold">Nima Pest Control</span>
+          </div>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Trusted pest control experts serving Vadodara since 2014. Committed to keeping homes and businesses pest-free with safe, effective treatments.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h3 class="font-medium mb-4">Quick Links</h3>
+          <nav class="space-y-3">
+            <a href="index.html" class="hover:text-secondary transition-colors text-sm">Home</a>
+            <a href="about.html" class="hover:text-secondary transition-colors text-sm">About</a>
+            <a href="services.html" class="hover:text-secondary transition-colors text-sm">Services</a>
+            <a href="reviews.html" class="hover:text-secondary transition-colors text-sm">Reviews</a>
+            <a href="contact.html" class="hover:text-secondary transition-colors text-sm">Contact</a>
+          </nav>
+        </div>
+
+        <!-- Contact Info -->
+        <div>
+          <h3 class="font-medium mb-4">Contact</h3>
+          <nav class="space-y-3">
+            <p class="text-slate-400 text-sm">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="mr-2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              A/501, Shantam, beside Bhavya Residency, Parvati Nagar, Tarsali, Vadodara, Gujarat 390009
+            </p>
+            <p class="text-slate-400 text-sm">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="mr-2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              073834 59245
+            </p>
+            <p class="text-slate-400 text-sm">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="mr-2">
+                <path d="M12 2a10 10 0 1 0 10 10A10.011 10.011 0 0 0 12 2Z"/>
+              </svg>
+              Mon - Sat: By Appointment / Call for Hours
+            </p>
+          </nav>
+        </div>
+      </div>
+
+      <!-- Bottom -->
+      <div class="pt-8 border-t border-slate-800/20 flex flex-col md:flex-row justify-between items-center gap-4">
+        <p class="text-slate-500 text-sm">2024 Nima Pest Control. All rights reserved.</p>
+        <nav class="flex gap-6">
+          <a href="index.html" class="hover:text-secondary transition-colors text-sm">Home</a>
+          <a href="about.html" class="hover:text-secondary transition-colors text-sm">About</a>
+          <a href="services.html" class="hover:text-secondary transition-colors text-sm">Services</a>
+          <a href="reviews.html" class="hover:text-secondary transition-colors text-sm">Reviews</a>
+          <a href="contact.html" class="hover:text-secondary transition-colors text-sm">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SHARED JAVASCRIPT -->
+  <script>
+    // Mobile menu toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    const mobileClose = document.getElementById('mobileClose');
+
+    function openMenu() {
+      mobileDrawer.classList.remove('translate-x-full');
+      mobileDrawer.classList.add('translate-x-0');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeMenu() {
+      mobileDrawer.classList.add('translate-x-full');
+      mobileDrawer.classList.remove('translate-x-0');
+      document.body.style.overflow = '';
+    }
+
+    if (menuToggle) {
+      menuToggle.addEventListener('click', openMenu);
+    }
+    if (mobileClose) {
+      mobileClose.addEventListener('click', closeMenu);
+    }
+
+    // Close drawer on link click
+    const drawerLinks = mobileDrawer.querySelectorAll('nav a');
+    drawerLinks.forEach(link => {
+      link.addEventListener('click', closeMenu);
+    });
+
+    // IntersectionObserver scroll reveal
+    const revealElements = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+          entry.target.style.transform = 'translateY(0)';
+        }
+      });
+    }, {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    });
+
+    // Initialize elements with inline visibility for reliability
+    document.addEventListener('DOMContentLoaded', () => {
+      revealElements.forEach(el => {
+        el.style.opacity = '1';
+        el.style.transform = 'translateY(0)';
+        el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+        revealObserver.observe(el);
+      });
+    });
+
+    // Floating WhatsApp button
+    const whatsappUrl = 'https://wa.me/917383459245';
+    const waButton = document.createElement('a');
+    waButton.href = whatsappUrl;
+    waButton.innerHTML = `
+      <div class="fixed bottom-6 right-6 z-50 flex items-center gap-2 rounded-full bg-green-500 p-3 hover:bg-green-600 transition-colors shadow-lg shadow-green-500/25">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="white">
+          <path d="M13.89 21.9L18.1 15.5L21.3 18.7L17.3 13.5L18.6 9.8L12.6 14.1L10.9 16.5L5.9 7.5L3.2 9.8L4.5 13.5L1.7 19.5L4.9 21.9L1 17.5L8.4 13.5L6.1 9.8L9.3 16.5L3.3 7.5ZM12 3L1 9h2v8h10v-8H12L12 3ZM12 3v8l7.5 4.5L15 21l-3.5-2.1L12 3Z"/>
+        </svg>
+        Chat on WhatsApp
+      </div>
+    `;
+    waButton.style.cssText = `
+      position: fixed;
+      bottom: 6rem;
+      right: 1.5rem;
+      z-index: 1000;
+    `;
+    document.body.appendChild(waButton);
+
+    // WhatsApp button click tracking (optional)
+    waButton.addEventListener('click', () => {
+      console.log('WhatsApp clicked');
+    });
+  </script>
+</body>
+</html>
